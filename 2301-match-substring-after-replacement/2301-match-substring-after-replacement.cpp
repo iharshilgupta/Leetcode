@@ -8,7 +8,13 @@ public:
         int r=s.size();
         int c=sub.size();
         for(int i=0;i<=r-c;++i){
+            // for(int j=0;j<mappings[0].size();++j){
+            //     if(mappings[i][j])
+            // }
             bool m=true;
+            // string rowStr(mappings[i].begin(),mappings[i].end());
+            // int left=0;
+            // string window="";
             for(int j=0;j<c;++j){
                 char sChar=s[i+j];
                 char subChar=sub[j];
